@@ -9,14 +9,15 @@ import Cart from './pages/Cart'
 
 
 import Navbar from './components/Navbar'
+import Carousel from './components/Carousel'
 
 const App = () => {
   return (
     <>
      <BrowserRouter>
-
       <Navbar />
-
+      <Carousel/>
+      
      <Routes>
       <Route path='/' element ={<Home />}></Route>
       <Route path='/products' element ={<Products />}></Route>
@@ -24,8 +25,10 @@ const App = () => {
       <Route path='/contact' element ={<Contact />}></Route>
       <Route path='/cart' element ={<Cart />}></Route>
      </Routes>
+     
      </BrowserRouter>
 
+    
 
      
 
